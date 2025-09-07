@@ -37,8 +37,7 @@ This project demonstrates how LLMs/Agents can interact with **external tools/API
 
 1. **Clone the repository**  
 ```bash
-git clone https://github.com/yourusername/pdf-qa-langgraph-chroma.git
-cd pdf-qa-langgraph-chroma
+git clone https://github.com/Sharul-repo/FastMCP-OpenAI-Agent-SDK-powered-assistant-.git
 
 # Install dependencies using uv (reads pyproject.toml + uv.lock)
 uv sync
