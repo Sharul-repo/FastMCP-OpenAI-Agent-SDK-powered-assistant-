@@ -1,0 +1,9 @@
+client.py
+./client.py
+.venv
+__pycache__/
+*.pyc
+.env
+venv/
+.idea/
+.DS_Store
